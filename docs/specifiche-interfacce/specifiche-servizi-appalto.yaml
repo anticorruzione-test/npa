@@ -2054,6 +2054,8 @@ components:
       $ref: 'https://raw.githubusercontent.com/anticorruzione-test/npa/dis_rettifica_orch/docs/modello-dati/modello-dati-npa.yaml#/components/schemas/SchedaListaType'
     SchedaConfermataMinimaleType:
       $ref: 'https://raw.githubusercontent.com/anticorruzione-test/npa/dis_rettifica_orch/docs/modello-dati/modello-dati-npa.yaml#/components/schemas/SchedaConfermataMinimaleType'
+    SchedaConfermataType:
+      $ref: 'https://raw.githubusercontent.com/anticorruzione-test/npa/dis_rettifica_orch/docs/modello-dati/modello-dati-npa.yaml#/components/schemas/SchedaConfermataType'
     SoggettoPartecipanteType:
       $ref: 'https://raw.githubusercontent.com/anticorruzione-test/npa/dis_rettifica_orch/docs/modello-dati/modello-dati-npa.yaml#/components/schemas/SoggettoPartecipanteType'
     EsitoOperazioneType:
@@ -2885,10 +2887,10 @@ components:
           description: ID utente che ha cancellato il contratto
           type: string
         schedeConfermate:
-          description: Lista schede confermate associate al contratto
+          description: Lista schede confermate associate al contratto, con codice e versione della scheda
           type: array
           items:
-            $ref: '#/components/schemas/SchedaConfermataMinimaleType'
+            $ref: '#/components/schemas/SchedaConfermataType'
         subappalti:
           description: Lista subappalti associati al contratto
           type: array

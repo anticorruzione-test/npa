@@ -265,12 +265,16 @@ components:
             format: date-time
             example: '2022-01-23T12:02:05Z'
       SchedaConfermataType:
-        description: Dati minimi di una scheda confermata, comprensivi del codice della scheda
+        description: Dati minimi di una scheda confermata, comprensivi del codice e della versione della scheda
         allOf: # estende la classe SchedaConfermataMinimaleType
           - $ref: '#/components/schemas/SchedaConfermataMinimaleType'
         properties:
           codice:
             $ref: '#/components/schemas/CodiceSchedaEnum'
+          versione:
+            description: versione della scheda
+            type: string
+            example: '1.0'
       SchedaListaType:
         description: Dati di sintesi di una scheda restituiti dal servizio ricerca-scheda
         type: object
