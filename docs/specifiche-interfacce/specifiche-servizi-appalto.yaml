@@ -489,14 +489,14 @@ paths:
           schema:
             type: string
             format: date-time
-          example: '2015-05-28T14:07:17Z'
+          example: '2015-05-28T14:07:17'
         - in: query
           name: dataCreazioneA
           description: Data di crezione dell'Appalto - intervallo precedente (A date-time specified by ISO 8601 as profiled by RFC 3339)
           schema:
             type: string
             format: date-time
-          example: '2015-05-28T14:07:17Z'  
+          example: '2015-05-28T14:07:17'  
         - in: query
           name: codiciScheda
           description: Codici scheda da utilizzare come filtro - sono restituiti i soli Appalti la cui scheda iniziale ha codice compreso nella lista. Il filtro non è sufficiente da solo, richiede la valorizzazione di almeno un altro parametro di ricerca - fare riferimento ai valori contenuti nel file [codiceScheda.json](https://raw.githubusercontent.com/anticorruzione-test/npa/dis_rettifica_orch/docs/modello-dati/tipologiche/codiceScheda.json)
