@@ -8,7 +8,7 @@ components:
       description: Oggetto che riporta i dati di anticipata esecuzione
       type: object
       additionalProperties: false
-      required: [codiceAusa,idPartecipante,cig,consegnaSottoRiserva,dataEffettivoInizio,dataFinePrevista]
+      required: [codiceAusa,idPartecipante,cig,dataEffettivoInizio,dataFinePrevista]
       properties:
         codiceAusa:
           description: Amministrazione firmataria
