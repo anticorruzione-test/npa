@@ -8,7 +8,7 @@ components:
       description: Oggetto che riporta i dati di sottoscrizione del contratto in caso di anticipata esecuzione
       type: object
       additionalProperties: false
-      required: [importoCauzione,dataDecorrenza,dataScadenza]
+      required: [importoCauzione,dataDecorrenza,dataScadenza,dataStipula]
       properties:
         dataStipula:
           description: Data stipula del contratto
