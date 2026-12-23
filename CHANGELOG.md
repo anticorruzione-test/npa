@@ -1923,7 +1923,7 @@ Adeguate le regole di validazione DMN al nuovo formato dei campi temporali, in c
 ### Schede
 * ticket 58793:
 	* modello-dati-schede-dati-comuni.yaml:
-		* modificato l'oggetto StazioneAppaltanteType: il campo funzioniSvolte diventa obbligatorio
+		* modificato l'oggetto StazioneAppaltanteType: il campo funzioniSvolte diventa obbligatorio, con almeno un elemento
 
 ### Tipologiche
 * ticket 58793:
@@ -1941,6 +1941,7 @@ Adeguate le regole di validazione DMN al nuovo formato dei campi temporali, in c
 		* aggiunto il tag gestioneSA per la gestione delle stazioni appaltanti associate a un appalto o a un piano
 		* aggiunte le operazioni idConsultaSA (POST /consulta-sa), idModificaSA (POST /modifica-sa), idAggiungiSA (POST /aggiungi-sa), idCancellaSA (POST /cancella-sa)
 		* aggiunti gli oggetti ConsultaSARequest, GestoreSARequest, SAType, GestoreSATipologicaType, StazioneAppaltanteGestoreSAType, ConsultaSAResponse, GestoreSAErrorResponse
+		* modificato l'oggetto SAType: il campo funzioniSvolte diventa obbligatorio, con almeno un elemento
 	* documento-specifiche-servizi-npa.md:
 		* paragrafo 4.5: aggiunti alla tabella Servizi e ruoli i servizi del contesto gestioneSA
 		* inserito il capitolo Contesto gestioneSA

@@ -416,6 +416,7 @@ components:
           type: string
         funzioniSvolte:
           type: array
+          minItems: 1
           items:
             $ref: '#/components/schemas/FunzioniDelegateEnum'          
         saTitolare:

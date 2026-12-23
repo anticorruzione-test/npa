@@ -2992,6 +2992,7 @@ components:
         - codiceFiscale
         - codiceAusa
         - centroDiCosto
+        - funzioniSvolte
       properties:
         codiceFiscale:
           description: codice fiscale della stazione appaltante
@@ -3013,8 +3014,9 @@ components:
           type: boolean
           example: true
         funzioniSvolte:
-          description: elenco delle funzioni svolte dalla stazione appaltante
+          description: elenco delle funzioni svolte dalla stazione appaltante (almeno una)
           type: array
+          minItems: 1
           items:
             $ref: '#/components/schemas/GestoreSATipologicaType'
     GestoreSATipologicaType:
