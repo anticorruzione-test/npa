@@ -1917,3 +1917,10 @@ Adeguate le regole di validazione DMN al nuovo formato dei campi temporali, in c
 	* specifiche-servizi-appalto.yaml:
 		* modificato il summary dell'operazione /cancella-appalto
 		* modificata la descrizione dell'operazione /cancella-appalto
+
+<summary><h1>Note di rilascio del TBD (DIG_PCP_05 - HUB Tipologiche)</h1></summary>
+
+### Tipologiche
+* DIG_PCP_05 - HUB Tipologiche:
+	* erroriBackoffice.json: creata la tipologica dei messaggi di errore dei servizi di backoffice dell'HUB Tipologiche (BO_ERR1 - BO_ERR17)
+	* errori.json: inseriti i messaggi di errore ERR161, ERR162, ERR163, ERR164, ERR165, ERR166 per la gestione delle tipologiche
