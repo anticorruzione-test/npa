@@ -1967,8 +1967,7 @@ Adeguate le regole di validazione DMN al nuovo formato dei campi temporali, in c
 
 ### Orchestratore
 * ticket 91168, 91175, 91297, 86956:
-	* schema-cronologia-schede.xlsx: aggiunte le righe relative alle schede P_SIMOG, S2_SIMOG, A_SIMOG, S3_SIMOG, S4_SIMOG, SC1_SIMOG, I1_SIMOG, SA1_SIMOG, SO1_SIMOG, RI1_SIMOG, M_SIMOG, RSU1_SIMOG, CS1_SIMOG, CO1_SIMOG, CL1_SIMOG, ANN_SIMOG, P_SMARTCIG, ID_SMARTCIG, ANN_SMARTCIG, con il relativo flusso di appartenenza
-	* creato il file schema-cronologia-schede SIMOG.xlsx con lo schema di cronologia comprensivo delle schede SIMOG e SMARTCIG e della colonna schedaAnnullabile valorizzata per le schede SIMOG
+	* schema-cronologia-schede.xlsx: aggiunte le righe relative alle schede P_SIMOG, S2_SIMOG, A_SIMOG, S3_SIMOG, S4_SIMOG, SC1_SIMOG, I1_SIMOG, SA1_SIMOG, SO1_SIMOG, RI1_SIMOG, M_SIMOG, RSU1_SIMOG, CS1_SIMOG, CO1_SIMOG, CL1_SIMOG, ANN_SIMOG, P_SMARTCIG, ID_SMARTCIG, ANN_SMARTCIG, con il relativo flusso di appartenenza e la colonna schedaAnnullabile valorizzata (SI per tutte le schede SIMOG tranne P_SIMOG e ANN_SIMOG; NO per le schede SMARTCIG)
 
 ### Specifiche di interfaccia
 * ticket 91168, 91175, 91297, 86956:
