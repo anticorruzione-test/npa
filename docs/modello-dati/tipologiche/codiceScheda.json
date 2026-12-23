@@ -989,6 +989,15 @@
     "dataFine":null
 },
 {
+    "codice":"SAE",
+    "descrizione": {
+		"it": "Scheda di anticipata esecuzione.",
+		"en": "Scheda di anticipata esecuzione."
+		},
+    "dataInizio":null,
+    "dataFine":null
+},
+{
     "codice":"SC1",
     "descrizione": {
 		"it": "Sottoscrizione del contratto.",
@@ -998,10 +1007,28 @@
     "dataFine":null
 },
 {
+    "codice":"SC1_1",
+    "descrizione": {
+		"it": "Sottoscrizione del contratto a seguito di anticipata esecuzione.",
+		"en": "Sottoscrizione del contratto a seguito di anticipata esecuzione."
+		},
+    "dataInizio":null,
+    "dataFine":null
+},
+{
     "codice":"I1",
     "descrizione": {
 		"it": "Avvio dell'esecuzione.",
 		"en": "Avvio dell'esecuzione."
+		},
+    "dataInizio":null,
+    "dataFine":null
+},
+{
+    "codice":"I1_1",
+    "descrizione": {
+		"it": "Avvio dell'esecuzione a seguito della comunicazione di anticipata esecuzione.",
+		"en": "Avvio dell'esecuzione a seguito della comunicazione di anticipata esecuzione."
 		},
     "dataInizio":null,
     "dataFine":null
@@ -1052,6 +1079,15 @@
     "dataFine":null
 },
 {
+    "codice":"SA1_1",
+    "descrizione": {
+		"it": "Stato finale di avanzamento lavori per qualunque procedura.",
+		"en": "Stato finale di avanzamento lavori per qualunque procedura."
+		},
+    "dataInizio":null,
+    "dataFine":null
+},
+{
     "codice":"RSU1",
     "descrizione": {
 		"it": "Comunicazione richiesta di subappalto per qualunque procedura. Articolo 119 decreto legislativo 36/2023.",
@@ -1065,6 +1101,24 @@
     "descrizione": {
 		"it": "Esito Richiesta subappalto; Autorizzazione/diniego subappalto. Articolo119 decreto legislativo 36/2023.",
 		"en": "Esito Richiesta subappalto; Autorizzazione/diniego subappalto. Articolo119 decreto legislativo 36/2023."
+		},
+    "dataInizio":null,
+    "dataFine":null
+},
+{
+    "codice":"ES1_1",
+    "descrizione": {
+		"it": "Esito richiesta subappalto; Autorizzazione subappalto.",
+		"en": "Esito richiesta subappalto; Autorizzazione subappalto."
+		},
+    "dataInizio":null,
+    "dataFine":null
+},
+{
+    "codice":"ES1_2",
+    "descrizione": {
+		"it": "Esito richiesta subappalto; Diniego subappalto.",
+		"en": "Esito richiesta subappalto; Diniego subappalto."
 		},
     "dataInizio":null,
     "dataFine":null
@@ -1128,6 +1182,69 @@
     "descrizione": {
 		"it": "Conclusione.",
 		"en": "Conclusione."
+		},
+    "dataInizio":null,
+    "dataFine":null
+},
+{
+    "codice":"CO1_1",
+    "descrizione": {
+		"it": "Conclusione per mancata stipula/esecuzione.",
+		"en": "Conclusione per mancata stipula/esecuzione."
+		},
+    "dataInizio":null,
+    "dataFine":null
+},
+{
+    "codice":"CO1_2",
+    "descrizione": {
+		"it": "Rescissione.",
+		"en": "Rescissione."
+		},
+    "dataInizio":null,
+    "dataFine":null
+},
+{
+    "codice":"CO1_3",
+    "descrizione": {
+		"it": "Conclusione ordinaria.",
+		"en": "Conclusione ordinaria."
+		},
+    "dataInizio":null,
+    "dataFine":null
+},
+{
+    "codice":"CO1_4",
+    "descrizione": {
+		"it": "Conclusione di affidamento diretto nei casi di mancata stipula/esecuzione.",
+		"en": "Conclusione di affidamento diretto nei casi di mancata stipula/esecuzione."
+		},
+    "dataInizio":null,
+    "dataFine":null
+},
+{
+    "codice":"CO1_5",
+    "descrizione": {
+		"it": "Conclusione di affidamento diretto nel caso di rescissione.",
+		"en": "Conclusione di affidamento diretto nel caso di rescissione."
+		},
+    "dataInizio":null,
+    "dataFine":null
+},
+{
+    "codice":"CO1_6",
+    "descrizione": {
+		"it": "Conclusione di affidamento diretto nel caso di conclusione ordinaria.",
+		"en": "Conclusione di affidamento diretto nel caso di conclusione ordinaria."
+		},
+    "dataInizio":null,
+    "dataFine":null
+},
+{
+    "codice":"COF",
+    "descrizione": {
+		"it": "Conclusione finale.",
+		"en": "Conclusione finale."
 		},
     "dataInizio":null,
     "dataFine":null

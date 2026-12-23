@@ -1941,6 +1941,7 @@ Adeguate le regole di validazione DMN al nuovo formato dei campi temporali, in c
 ### Tipologiche
 * ticket 68714, 91106, 91109 e 91114:
 	* aggiunta la tipologica causaMancataStipula.json
+	* codiceScheda.json: aggiunti i codici scheda SAE, I1_1, SC1_1, CO1_1, CO1_2, CO1_3, CO1_4, CO1_5, CO1_6, COF, ES1_1, ES1_2, SA1_1
 	* statoLotto.json: aggiunto lo stato CONCL (Concluso)
 * DIG_PCP_21 - Refactoring Orchestratore:
 	* errori.json: inserito il messaggio di errore ERR191 (idAppalto e idContratto non coerenti) per il servizio ricerca-contratto
