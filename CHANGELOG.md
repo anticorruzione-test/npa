@@ -1918,17 +1918,32 @@ Adeguate le regole di validazione DMN al nuovo formato dei campi temporali, in c
 		* modificato il summary dell'operazione /cancella-appalto
 		* modificata la descrizione dell'operazione /cancella-appalto
 
-<summary><h1>Note di rilascio del TBD</h1></summary>
+<summary><h1>Note di rilascio del TBD (DIG_PCP_21 - Refactoring Orchestratore)</h1></summary>
+
+### Modello Dati
+* DIG_PCP_21 - Refactoring Orchestratore:
+	* modello-dati-npa.yaml:
+		* AppaltoType: aggiunti i campi codiceScheda, faseOrchestratore, regCodPiattaforma, importo, dataModifica, messaggioOscuramentoAvviso
+		* LottoType: aggiunto il campo importoAggiudicazione
+		* aggiunti gli oggetti LottoTypeCompleto, PartecipanteLottoType, SoggettoPartecipanteType (servizio recupera-cig), SchedaConfermataMinimaleType, SchedaConfermataType (con codice e versione della scheda) e SchedaListaType (servizio ricerca-scheda)
+		* DatiPianoBaseType: aggiornata la definizione del campo idPianificazione, aggiunti i campi dataCreazione, dataModifica, messaggioOscuramentoAvviso
+		* AvvisoCommonType: aggiunto il campo messaggioOscuramentoAvviso; AvvisoType estende AvvisoBaseType
+		* SchedaComunicaAppaltoType: aggiunto il campo messaggioOscuramentoAvviso
+		* SchedaPostPubblicazioneType: aggiunti i campi idAppalto, regCodPiattaforma, messaggioOscuramentoAvviso
+		* SchedaType, SchedaPostPubblicazioneType, AvvisoPVLOscuratoType: rinominati i campi _stato, _dataCreazione, _dataModifica in stato, dataCreazione, dataModifica, come restituiti dai servizi
 
 ### Schede
 * ticket 68714, 91106, 91109 e 91114:
 	* aggiunte le schede SAE, I1_1, SC1_1, CO1_1, CO1_2, CO1_3, CO1_4, CO1_5, CO1_6, COF, ES1_1, ES1_2, SA1_1 (file modello-dati-schede-<codice>.yaml)
 	* modello-dati-schede-dati-comuni.yaml:
-		* aggiunto l'oggetto MotiviMancataStipulaEnum
+		* aggiunti gli oggetti MotiviMancataStipulaEnum (schede CO1_1, CO1_4) e MotiviRescissioneEnum (schede CO1_2, CO1_5)
 
 ### Tipologiche
 * ticket 68714, 91106, 91109 e 91114:
 	* aggiunta la tipologica causaMancataStipula.json
+	* statoLotto.json: aggiunto lo stato CONCL (Concluso)
+* DIG_PCP_21 - Refactoring Orchestratore:
+	* errori.json: inserito il messaggio di errore ERR191 (idAppalto e idContratto non coerenti) per il servizio ricerca-contratto
 
 ### Regole
 * ticket 68714, 91106, 91109 e 91114:
@@ -1938,7 +1953,22 @@ Adeguate le regole di validazione DMN al nuovo formato dei campi temporali, in c
 * ticket 68714, 91106, 91109 e 91114:
 	* schema-cronologia-schede.xlsx:
 		* aggiunte le informazioni relative alle schede SAE, I1_1, SC1_1, CO1_1, CO1_2, CO1_3, CO1_4, CO1_5, CO1_6, COF, ES1_1, ES1_2, SA1_1
-		* modificata la colonna schedaSuccessiva per le schede ID, M*, S3, S4
+		* chiuse al 24/11/2026 (colonna dataFine) le schede ES1 e CO1, sostituite rispettivamente dalle schede ES1_1, ES1_2 e CO1_1 - CO1_6
+		* colonna schedaSuccessiva:
+			* valorizzata a FALLBACK per le schede ID, M1, M1_40, M2, M2_40, S3, S4
+			* inserite le nuove schede SAE, CO1_1 - CO1_6 e COF tra le schede successive delle schede di affidamento e aggiudicazione (AD1_25 - AD1_28, AD2_25 - AD2_28, AD3, AD4, A1_29 - A1_37, A2_29 - A2_37, A3_1 - A3_6, A4_1 - A4_6, A7_1_1, A7_1_2) e delle schede di esecuzione (SC1, I1, SA1, RSU1, ES1, CS1, SO1, SQ1, RI1, AC1, IR1, CM1)
+			* CL1 e NAG: scheda successiva COF; AVR: aggiornato l'elenco delle schede successive
+		* colonna flussoAppartenenza:
+			* valorizzata per le schede PL1_1 - PL1_9 (flussi 11 - 19) e PL2_7 - PL2_9 (flussi 27 - 29)
+			* aggiunti i flussi 17, 18, 19 alle schede P1_15_2, P1_16, P1_17, P1_18, i flussi 27, 28, 29 alle schede P2_16, P2_17, P2_18 e alla scheda AVR
+			* A1_30: flusso 115 sostituito da 115_2; M1_40: corretto il separatore dei flussi
+			* ANN, CM2, CO2: rimosso il flusso 300
+		* colonna fase: aggiornata per le schede ID, S3, CO1, CO2, CL1, COC
+		* colonna servizioPostAnnullamento: valorizzata a operazionePostAnnullamento per le schede S3, CO1, CO2, ANN
+		* colonna codiciSchedeCorrelate: aggiunta la scheda ES1_1 per la scheda CS1
+		* colonna nuovoStatoContratto: valorizzata a CONCL per la scheda COC
+		* colonna schedaPreinformazione: valorizzata a NO per le schede P1_10 - P1_24 e S1
+		* colonne dataInizio e dataFine: valorizzate per le schede che ne erano prive
 		* aggiunta la colonna sottofaseEsecuzione: sottofase della fase di esecuzione contrattuale a cui appartiene la scheda
 		* aggiunta la colonna avvioSottofase: se valorizzata a SI la scheda deve essere inviata tramite il servizio comunicaPostPubblicazione e determina l'avvio della relativa sottofase della fase di esecuzione
 		* aggiunta la colonna codiciSchedaDaverificare: codici delle schede che avviano sottoprocessi, di cui è necessario verificare la corretta chiusura prima di accedere alla sottofase successiva
@@ -1947,6 +1977,18 @@ Adeguate le regole di validazione DMN al nuovo formato dei campi temporali, in c
 * ticket 84595:
 	* schema-cronologia-schede.xlsx: aggiunta la colonna schedaRettificabile: se valorizzata a SI la scheda può essere utilizzata tramite il servizio rettifica-avviso, se valorizzata a NO la scheda non è rettificabile
 
+### Specifiche di interfaccia
+* DIG_PCP_21 - Refactoring Orchestratore:
+	* specifiche-servizi-appalto.yaml:
+		* ricerca-piano: aggiunti i parametri idPianificazione e codiciScheda
+		* ricerca-appalto: aggiunti i parametri codiciScheda e abilitaPresaCarico
+		* recupera-cig: aggiunto il parametro cig; la response restituisce LottoTypeCompleto (dati del lotto, schede confermate e partecipanti)
+		* esito-operazione: aggiunto il parametro idScheda
+		* ricerca-scheda: la response restituisce SchedaListaType
+		* ricerca-contratto: i parametri idAppalto, cig e idContratto sono facoltativi (almeno uno obbligatorio), con verifica della coerenza reciproca (ERR66, ERR160, ERR191); ContrattoTypeCompleto: schedeConfermate di tipo SchedaConfermataType, subappalti di tipo SubappaltoTypeCompleto, aggiunto il campo sottofaseEsecuzione
+
 ### Documentazione
 * ticket 68714, 91106, 91109 e 91114:
 	* linea-guida-orchestratore-anac-pcp.md: creata la linea guida dell'orchestratore ANAC PCP
+* DIG_PCP_21 - Refactoring Orchestratore:
+	* documento-specifiche-servizi-npa.md: aggiornate le descrizioni dei servizi ricerca-piano, ricerca-appalto, recupera-cig, consulta-scheda, esito-operazione e ricerca-contratto
