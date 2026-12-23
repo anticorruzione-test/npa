@@ -13,6 +13,93 @@ pertanto, nelle segnalazioni non devono quindi essere inserite informazioni rise
 
 Qualora fosse necessario trasmettere informazioni riservate, dovranno essere utilizzati canali alternativi, previamente concordati con ANAC.
 
+## 22/12/2026 - Aggiornamento del certificato SSL dei servizi ANAC
+Il certificato SSL dei servizi ANAC verrà aggiornato mercoledì 23 dicembre 2026 in tutti gli ambienti (Qualificazione, Esercizio e Attestazione).
+Si precisa che la catena di certificazione del nuovo certificato è diversa rispetto a quella del certificato in scadenza.
+
+Il certificato aggiornato è disponibile [qui](https://github.com/anticorruzione/npa/tree/main/docs/certificato%20SSL)
+
+## 15/12/2026 - Disservizi annunciati dal TeD sulle API di test e produzione
+Si riportano di seguito gli avvisi ricevuti dal TeD alle ore 17.23 di oggi, 15 dicembre<br>
+We would like to inform you that a maintenance is scheduled for TED Developer portal in the <b>Production environment</b> on <b>Thursday, 17 December 2026, from 07:00 to 09:00 CET</b>.
+As a result of this maintenance, the TED API in Production may experience brief service disruptions during this period. Please inform your users accordingly.
+We apologise for the short notice and any inconvenience this may cause.
+Thank you for your understanding.<br></br>
+Please be informed that, due to scheduled maintenance on <b>16 December 2026, from 16:00 to 18:00 CET</b>, users may experience temporary disruptions to services in the TED API <b>Preview environment</b>.
+Please inform your users if necessary.
+We apologise for any inconvenience and thank you for your understanding.
+
+ ## 15/12/2026 - Chiusura disservizio TeD
+Si riporta di seguito l'avviso ricevuto dal TeD alle ore 11.49 di oggi, 15 dicembre<br>
+We are pleased to confirm that the notice submission service has been fully restored as of 09:19:14 CET on 15 December 2026.
+The incident was caused by a database issue that prevented new submissions from being processed. This required additional time to clear before full functionality could be restored.
+We sincerely apologise for any disruption this may have caused to your workflows.
+Please proceed with your submissions as usual. 
+
+## 15/12/2026 - Disservizio TeD
+Si riporta di seguito l'avviso ricevuto dal TeD alle ore 08.59 di oggi, 15 dicembre<br>
+We are currently working on a fix for an issue that blocked the submission of notices starting around 11:23 CET on 14 Dec 2026. Our team aims to resolve this by this morning.
+Please inform your users as needed and we apologise for any inconvenience this may cause.
+We will keep you updated. Thank you for your understanding
+
+## 27/11/2026 - Disservizio annunciato dal TeD sulle API di produzione
+Si riporta di seguito l'avviso ricevuto dal TeD alle ore 17.19 di oggi, 27 novembre
+We would like to inform you that urgent maintenance is scheduled for eNotices2 in the Production environment on Monday, 30 November 2026, from 07:00 to 09:00 CET.  As a result of this maintenance, the TED Publication API in Production may experience brief service disruptions during this period. Please inform your users accordingly. We apologise for the short notice and any inconvenience this may cause
+
+## 23/11/2026 - Indisponibilità delle API TeD in ambiente di test
+Le API TeD in ambiente di "preview" (test) sono attualmente indisponibili. 
+Da comunicazione di questa mattina non è al momento disponibile una data prevista per il ripristino del servizio.
+Per quanto riguarda ANAC il disservizio impatta su entrambi gli ambienti di qualificazione e attestazione.
+
+## 19/11/2026 - Nuovo disservizio annunciato dal TeD sulle API di produzione
+Si riporta di seguito l'avviso ricevuto dal TeD alle ore 16.12 di oggi, 19 novembre
+
+Dear ANAC,  
+We would like to inform you that urgent maintenance is scheduled for the TED API Production environment on Friday, 20 November 2026, from 09:00 to 11:00 CET.  During this period, TED API services may be unavailable. 
+Please inform your users.  
+We apologise for the short notice and any inconvenience this may cause
+
+## 18/11/2026 - Disservizio annunciato dal TeD sulle API di produzione
+Si riporta di seguito l'avviso ricevuto dal TeD alle ore 10.44 di oggi, 18 novembre, con la rettifica pubblicata nel pomeriggio 
+
+Dear ANAC,
+Please be informed that the TED API in the Production environment will be unavailable on Thursday, 19 November 2026, from 10:00 to 13:00 CET, due to scheduled maintenance.
+Please inform your users accordingly, if necessary.
+We apologise for any inconvenience this may cause
+
+## 25/08/2026 - Disservizio annunciato dal TeD sulle API di produzione
+Si riporta di seguito l'avviso ricevuto dal TeD alle ore 17.02 di ieri, 24 agosto
+
+Dear developers
+Please be informed that the TED API Publication API in the Production environment will be unavailable on 27 August 2026, from 06:30 to 09:30 CEST, due to planned maintenance on the TED publication infrastructure.
+
+During this period, publication-related operations in Production will not be available. 
+
+## 04/08/2026 - Nuovo disservizio annunciato dal TeD sulle API di produzione
+Si riporta di seguito l'avviso ricevuto dal TeD alle ore 17.08 di ieri, 3 agosto
+
+Dear developers
+Due to scheduled maintenance, the TED Developer Portal in Production will be unavailable on 6 August between 07:00 and 09:00 (CEST). 
+As a result, all TED API operations requiring an authentication key will be affected during this period. We suggest that you inform your users if needed.
+We apologise for the inconvenience and thank you for your understanding
+
+
+## 28/07/2026 - Disservizio annunciato dal TeD sulle API di produzione
+Si riporta di seguito l'avviso ricevuto dal TeD alle ore 13.57 di oggi, 28 luglio
+
+Dear developers
+Please be informed that the TED API Publication API in the Production environment will be unavailable on 3 August 2026, from 07:00 to 08:00 CEST, due to planned maintenance on the TED publication infrastructure.
+During this period, publication-related operations in Production will not be available. Please inform your users if necessary. Thank you for your understanding.
+
+## 20/07/2026 - Aggiornamento del certificato SSL dei servizi ANAC
+Il certificato SSL dei servizi ANAC verrà aggiornato lunedì 27 luglio 2026 in tutti gli ambienti (Qualificazione, Esercizio e Attestazione).
+Si precisa che la catena di certificazione rimarrà invariata rispetto al certificato in scadenza.
+
+Il certificato aggiornato è disponibile [qui](https://github.com/anticorruzione/npa/tree/main/docs/certificato%20SSL)
+
+## 24/06/2026 - Possibili disservizi sui servizi PCP e FVOE di Esercizio per manutenzione straordinaria
+A causa di un intervento di manutenzione straordinaria, dalle ore 17.00 alle ore 20.00 di giovedì 25 giugno 2026 i servizi di interoperabilità erogati alle Piattaforme di Approvvigionamento Digitale in ambiente di Esercizio potranno subire saltuari disservizi di breve durata
+
 ## 18/05/2026 - Sospensione dei servizi FVOE di Esercizio per manutenzione straordinaria
 A causa di un intervento di manutenzione straordinaria, dalle ore 16.00 di venerdì 22 maggio 2026 alle ore 8.00 di lunedì 25 maggio 2026 verranno sospesi i servizi del Fascicolo Virtuale dell'Operatore Economico compresi quelli erogati alle Piattaforme di Approvvigionamento Digitale
 
@@ -254,8 +341,12 @@ Nella tabella seguente sono disciplinati i tempi massimi e minimi per l'adozione
 **NB**: l'aggiornamento del flusso di monitoraggio può includere l'aggiornamento o l'estensione del modello dati anche mediante l'introduzione di nuove schede.
 
 ## Standard adottati
- - eForms sdk versione 1.9.0 fino al 27/03/2025; 1.12 dal 27/03/2025
- - ESPD versione 2.1.1;
+* eForms:
+  * versione 1.9.0 fino al 27/03/2025; 
+  * versione 1.12 dal 27/03/2025;
+  * versione 1.13.3 dal 30/09/2026;
+
+* ESPD versione 2.1.1;
 
 **NB**: nel momento in cui il sistema sarà in esercizio, l'upgrade delle versioni utilizzate sarà pubblicato con almeno 90 giorni di anticipo.
 

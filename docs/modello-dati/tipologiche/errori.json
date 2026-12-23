@@ -1448,6 +1448,15 @@
     "dataFine":null
 },
 {
+	"codice":"ERR160",
+    "descrizione": {
+		"it": "CIG e idContratto non coerenti.",
+		"en": "CIG e idContratto non coerenti."
+	},
+    "dataInizio":null,
+    "dataFine":null
+},
+{
 	"codice":"ERR167",
     "descrizione": {
 		"it": "Esiste già un elenco di SA per l'appalto indicato.",
@@ -2933,6 +2942,33 @@
     "descrizione": {
 		"it": "Per appalti di servizi e forniture l'importo non può superare i 140000 euro.",
 		"en": "Per appalti di servizi e forniture l'importo non può superare i 140000 euro."
+	},
+    "dataInizio":null,
+    "dataFine":null
+},
+{
+    "codice":"REG146",
+    "descrizione": {
+		"it": "In caso di richiesta di rimozione il campo cup non va compilato.",
+		"en": "In caso di richiesta di rimozione il campo cup non va compilato."
+	},
+    "dataInizio":null,
+    "dataFine":null
+},
+{
+    "codice":"REG147",
+    "descrizione": {
+		"it": "Il cig indicato corrisponde ad una procedura per cui non è prevista la fase di esecuzione.",
+		"en": "Il cig indicato corrisponde ad una procedura per cui non è prevista la fase di esecuzione."
+	},
+    "dataInizio":null,
+    "dataFine":null
+},
+{
+    "codice":"REG148",
+    "descrizione": {
+		"it": "Compilare almeno uno dei dati di esecuzione per cui si richiede l'integrazione.",
+		"en": "Compilare almeno uno dei dati di esecuzione per cui si richiede l'integrazione."
 	},
     "dataInizio":null,
     "dataFine":null
